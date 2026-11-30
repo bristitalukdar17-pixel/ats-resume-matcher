@@ -12,7 +12,7 @@ Python, `sentence-transformers`, `scikit-learn`, `pypdf`, Regex, Streamlit
 
 ## Run Locally
 ```bash
-git clone [https://github.com/](https://github.com/)bristitalukdar17-pixel/ats-resume-matcher.git
+git clone https://github.com/bristitalukdar17-pixel/ats-resume-matcher.git
 cd ats-resume-matcher
 python -m venv .venv
 .venv\Scripts\Activate.ps1
@@ -21,4 +21,4 @@ streamlit run app.py
 ```
 
 ## Live Demo
-[Add your Streamlit URL here after deployment]
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ats-resume-matcher-bristi.streamlit.app)
